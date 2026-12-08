@@ -1,0 +1,360 @@
+/* Variables para colores y medidas */
+:root {
+    --color-fondo: #f7f2e9;
+    --color-panel: #fffdf9;
+    --color-primario: #28594b;
+    --color-acento: #df744d;
+    --sombra: 0 8px 24px rgba(45, 67, 53, 0.14);
+}
+
+.main-hospedaje {
+    padding: 0 !important;
+    min-height: calc(100vh - 4rem);
+}
+
+.contenedor-principal {
+    display: flex;
+    width: 100%;
+    min-height: calc(100vh - 4rem);
+    height: calc(100vh - 4rem);
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.panel-info {
+    flex: 0 0 350px;
+    box-sizing: border-box;
+    background: linear-gradient(180deg, #fffdf9 0%, #fbf7ee 100%);
+    box-shadow: var(--sombra);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    z-index: 10;
+    overflow-y: auto;
+}
+
+.mensaje-defecto {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #7f8c8d;
+    font-size: 1.1rem;
+    font-style: italic;
+}
+
+.mensaje-defecto p {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.datos-hospedaje {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.encabezado-hospedaje p,
+.seccion-ficha p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+.encabezado-hospedaje p {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 999px;
+    background-color: #e9f2e8;
+    color: #3e7056;
+    font-size: 0.88rem;
+    font-weight: 700;
+}
+
+.seccion-ficha {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+}
+
+.seccion-ficha h3 {
+    margin: 0;
+    font-size: 1rem;
+    color: var(--color-primario);
+}
+
+.subseccion-contacto {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    padding-top: 4px;
+}
+
+.subseccion-contacto h4 {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #8b604d;
+}
+
+.enlaces-whatsapp {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.btn-cerrar {
+    align-self: flex-end;
+    padding: 8px 12px;
+    border: 1px solid #ead8c8;
+    border-radius: 9px;
+    background-color: #fff5eb;
+    color: var(--color-primario);
+    cursor: pointer;
+    font: inherit;
+    font-weight: bold;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.btn-cerrar:hover {
+    background-color: var(--color-acento);
+    color: var(--color-panel);
+}
+
+.imagen-hospedaje {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#info-foto {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(55, 76, 58, 0.18);
+}
+
+.imagen-hospedaje h2 {
+    margin: 0;
+    color: var(--color-primario);
+    font-size: 1.25rem;
+    line-height: 1.25;
+}
+
+.imagen-hospedaje.sin-foto {
+    gap: 0;
+}
+
+.btn-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    background-color: #edf3ec;
+    color: var(--color-primario);
+    text-decoration: none;
+    border: 1px solid rgba(40, 89, 75, 0.08);
+    border-radius: 9px;
+    font-weight: bold;
+    transition: background-color 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+
+.icono-interfaz {
+    width: 1.15em;
+    height: 1.15em;
+    flex: 0 0 1.15em;
+}
+
+.btn-link:hover {
+    background-color: #dcebdd;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(40, 89, 75, 0.12);
+}
+
+#link-direccion {
+    background-color: #eaf1fb;
+    color: #345b82;
+}
+
+#link-direccion:hover {
+    background-color: #d9e6f7;
+}
+
+.enlaces-whatsapp .btn-link {
+    background-color: #e7f4e8;
+    color: #286844;
+}
+
+.enlaces-whatsapp .btn-link:hover {
+    background-color: #d6ebd9;
+}
+
+#link-rrss {
+    background-color: #f7eaf0;
+    color: #874763;
+}
+
+#link-rrss:hover {
+    background-color: #f0dce6;
+}
+
+.btn-link-deshabilitado,
+.btn-link-deshabilitado:hover {
+    color: #68737d;
+    background-color: #ecf0f1;
+    cursor: not-allowed;
+    opacity: 0.75;
+    transform: none;
+}
+
+.servicios ul {
+    margin: 0;
+    padding-left: 22px;
+    line-height: 1.6;
+}
+
+.servicios li::marker {
+    color: var(--color-acento);
+}
+
+.contenedor-mapa {
+    flex-grow: 1;
+    position: relative;
+    background-color: #f1eadc;
+    background-image: url('../multimedia/imagenes/mapa jauregui con parroquias.svg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    overflow: hidden;
+}
+
+.pin {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    z-index: 5;
+    cursor: pointer;
+}
+
+.chinche-pin {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 15px;
+    height: 15px;
+    background-color: var(--color-acento);
+    border: 1px solid #c0392b;
+    border-radius: 50%;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    transform: translateX(-50%);
+    transition: transform 0.2s ease;
+}
+
+.chinche-pin::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    left: 50%;
+    width: 2px;
+    height: 6px;
+    background-color: #b2bec3;
+    transform: translateX(-50%);
+}
+
+.pin[data-parroquia="Emilio Constantino Guerrero"] .chinche-pin {
+    background-color: #0984e3;
+    border-color: #0056b3;
+}
+
+.pin[data-parroquia="Miguel Antonio Salas"] .chinche-pin {
+    background-color: #2ecc71;
+    border-color: #27ae60;
+}
+
+.pin[data-parroquia="La Grita"] .chinche-pin {
+    background-color: #ff4757;
+    border-color: #c0392b;
+}
+
+.pin:hover,
+.pin:focus-visible {
+    transform: scale(1.08);
+}
+
+.pin:focus-visible {
+    outline: 2px solid #1a73e8;
+    outline-offset: 4px;
+}
+
+.vista-previa {
+    position: absolute;
+    left: 50%;
+    bottom: calc(100% + 8px);
+    transform: translateX(-50%);
+    min-width: 120px;
+    background-color: rgba(17, 24, 39, 0.88);
+    color: #fff;
+    border-radius: 8px;
+    padding: 6px 8px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease, visibility 0.2s ease;
+    pointer-events: none;
+    z-index: 30;
+}
+
+.pin:hover .vista-previa,
+.pin:focus-visible .vista-previa {
+    opacity: 1;
+    visibility: visible;
+}
+
+.vista-previa img {
+    width: 100%;
+    max-width: 120px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+}
+
+.vista-previa span {
+    font-size: 0.72rem;
+    text-align: center;
+    line-height: 1.2;
+}
+
+@media (max-width: 768px) {
+    .main-hospedaje {
+        min-height: auto;
+    }
+
+    .contenedor-principal {
+        flex-direction: column;
+        height: auto;
+        min-height: calc(100vh - 4rem);
+    }
+
+    .panel-info {
+        flex-basis: auto;
+        max-height: 45vh;
+        box-shadow: none;
+        border-bottom: 1px solid rgba(0,0,0,0.08);
+    }
+
+    .contenedor-mapa {
+        min-height: 420px;
+    }
+}

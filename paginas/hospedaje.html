@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospedaje</title>
+    <link rel="icon" type="image/svg+xml" href="../multimedia/iconos/sendero_andino.svg">
+    <link rel="stylesheet" href="../css/sty_ppal.css">
+    <link rel="stylesheet" href="../css/hospedaje sa.css">
+</head>
+<body>
+    <header>
+        <div class="left">
+            <div class="menu-container">
+                <div class="menu" id="menu">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div>
+            </div>
+            <div class="brand">
+                <img src="../multimedia/imagenes/sendero_andino.jpeg" alt="Logo de Sendero Andino" class="logo">
+                <span class="name">Sendero Andino</span>
+            </div>
+        </div>
+    </header>
+    <div class="sidebar" id="sidebar">
+        <nav>
+            <ul>
+                <li>
+                    <a href="../index.html">
+                        <img src="../multimedia/iconos/inicio.svg" alt="Inicio">
+                        <span>Inicio</span>
+                    </a>
+                    <a href="../paginas/gastronomia.html">
+                        <img src="../multimedia/iconos/gastronomia.svg" alt="Gastronomía">
+                        <span>Gastronomía</span>
+                    </a>
+                    <a href="../paginas/cultura.html">
+                        <img src="../multimedia/iconos/cultura.svg" alt="Cultura">
+                        <span>Cultura</span>
+                    </a>
+                    <a href="../paginas/historia.html">
+                        <img src="../multimedia/iconos/historia.svg" alt="Historia">
+                        <span>Historia</span>
+                    </a>
+                    <a href="../paginas/turismo.html">
+                        <img src="../multimedia/iconos/turismo.svg" alt="Turismo">
+                        <span>Turismo</span>
+                    </a>
+                    <a href="../paginas/ferias_fiestas.html">
+                        <img src="../multimedia/iconos/ferias_fiestas.svg" alt="Ferias y fiestas">
+                        <span>Ferias y fiestas</span>
+                    </a>
+                    <a href="../paginas/naturaleza.html">
+                        <img src="../multimedia/iconos/naturaleza.svg" alt="Naturaleza">
+                        <span>Naturaleza</span>
+                    </a>
+                    <a href="../paginas/hospedaje.html" class="selected">
+                        <img src="../multimedia/iconos/V hospedaje.svg" alt="Hospedaje">
+                        <span>Hospedaje</span>
+                    </a>
+                    <a href="../paginas/religion.html">
+                        <img src="../multimedia/iconos/religion.svg" alt="Religión">
+                        <span>Religión</span>
+                    </a>
+                    <a href="../paginas/rutas.html">
+                        <img src="../multimedia/iconos/rutas.svg" alt="Rutas">
+                        <span>Rutas</span>
+                    </a>
+                    <a href="../paginas/sabanagrande_mas.html">
+                        <img src="../multimedia/iconos/sg_icono.svg" alt="Sabana Grande">
+                        <span>Sabana Grande</span>
+                    </a>
+                    <a href="../paginas/pueblohondo_emg.html">
+                        <img src="../multimedia/iconos/ph_icono.svg" alt="Pueblo Hondo">
+                        <span>Pueblo Hondo</span>
+                    </a>
+                    <a href="../paginas/simbolos.html">
+                        <img src="../multimedia/iconos/simbolos.svg" alt="Símbolos">
+                        <span>Símbolos</span>
+                    </a>
+                    <a href="../paginas/recuerdo.html">
+                        <img src="../multimedia/iconos/recuerdo.svg" alt="Deja tu recuerdo">
+                        <span>Deja tu recuerdo</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <main id="main" class="main-hospedaje">
+        <div class="contenedor-principal">
+            <aside class="panel-info">
+                <div id="mensaje-defecto" class="mensaje-defecto">
+                    <p>
+                        <img class="icono-interfaz" src="../multimedia/iconos/dirección.svg" alt="dirección" aria-hidden="true">
+                        <span>Haz clic en cualquier pin del mapa para ver la información del hospedaje.</span>
+                    </p>
+                </div>
+
+                <div id="datos-hospedaje" class="datos-hospedaje" hidden>
+                    <button id="cerrar-info" class="btn-cerrar" type="button">Cerrar información</button>
+                    <header class="encabezado-hospedaje">
+                        <p id="info-parroquia"></p>
+                    </header>
+
+                    <div class="imagen-hospedaje">
+                        <h2 id="info-nombre">Nombre de la Posada</h2>
+                        <img id="info-foto" src="" alt="Foto del hospedaje">
+                    </div>
+
+                    <section class="seccion-ficha" aria-labelledby="titulo-direccion">
+                        <h3 id="titulo-direccion">Dirección</h3>
+                        <a id="link-direccion" href="#" target="_blank" rel="noopener noreferrer" class="btn-link">
+                            <img class="icono-interfaz" src="../multimedia/iconos/dirección.svg" alt="dirección" aria-hidden="true">
+                            <span>Ver en Google Maps</span>
+                        </a>
+                    </section>
+
+                    <section class="seccion-ficha" aria-labelledby="titulo-contacto">
+                        <h3 id="titulo-contacto">Contacto</h3>
+                        <div class="subseccion-contacto" aria-labelledby="titulo-whatsapp">
+                            <h4 id="titulo-whatsapp">WhatsApp</h4>
+                            <div id="enlaces-whatsapp" class="enlaces-whatsapp"></div>
+                            <p id="estado-contacto" hidden>Números de WhatsApp pendientes de agregar.</p>
+                        </div>
+
+                        <div id="seccion-rrss" class="subseccion-contacto" aria-labelledby="titulo-redes" hidden>
+                            <h4 id="titulo-redes">Redes sociales</h4>
+                            <a id="link-rrss" href="#" target="_blank" rel="noopener noreferrer" class="btn-link" hidden>
+                                <img class="icono-interfaz" src="../multimedia/iconos/instagram.svg" alt="Instagram" aria-hidden="true">
+                                <span>Ver Instagram</span>
+                            </a>
+                            <p id="estado-rrss" hidden>Instagram pendiente de agregar.</p>
+                        </div>
+                    </section>
+
+                    <section id="contenedor-servicios" class="seccion-ficha servicios" aria-labelledby="titulo-servicios">
+                        <h3 id="titulo-servicios">Servicios</h3>
+                        <ul id="info-servicios"></ul>
+                        <p id="estado-servicios" hidden>Servicios: pendientes de agregar.</p>
+                    </section>
+                </div>
+            </aside>
+
+            <section class="contenedor-mapa" id="mapa" aria-label="Mapa de hospedajes del municipio Jáuregui"></section>
+        </div>
+    </main>
+    <script src="../js/app_ppal.js" defer></script>
+    <script src="../js/hospedaje sa.js" defer></script>
+</body>
+</html>

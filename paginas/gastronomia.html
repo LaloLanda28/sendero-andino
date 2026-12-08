@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gastronomía</title>
+    <link rel="icon" type="image/svg+xml" href="../multimedia/iconos/sendero_andino.svg">
+    <link rel="stylesheet" href="../css/sty_ppal.css">
+    <link rel="stylesheet" href="../css/gastronomia sa.css">
+</head>
+<body>
+    <header>
+        <div class="left">
+            <div class="menu-container">
+                <div class="menu" id="menu">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div>
+            </div>
+            <div class="brand">
+                <img src="../multimedia/imagenes/sendero_andino.jpeg" alt="Logo de Sendero Andino" class="logo">
+                <span class="name">Sendero Andino</span>
+            </div>
+        </div>
+    </header>
+    <div class="sidebar" id="sidebar">
+        <nav>
+            <ul>
+                <li>
+                    <a href="../index.html">
+                        <img src="../multimedia/iconos/inicio.svg" alt="Inicio">
+                        <span>Inicio</span>
+                    </a>
+                    <a href="../paginas/gastronomia.html" class="selected">
+                        <img src="../multimedia/iconos/V gastronomia.svg" alt="Gastronomía">
+                        <span>Gastronomía</span>
+                    </a>
+                    <a href="../paginas/cultura.html">
+                        <img src="../multimedia/iconos/cultura.svg" alt="Cultura">
+                        <span>Cultura</span>
+                    </a>
+                    <a href="../paginas/historia.html">
+                        <img src="../multimedia/iconos/historia.svg" alt="Historia">
+                        <span>Historia</span>
+                    </a>
+                    <a href="../paginas/turismo.html">
+                        <img src="../multimedia/iconos/turismo.svg" alt="Turismo">
+                        <span>Turismo</span>
+                    </a>
+                    <a href="../paginas/ferias_fiestas.html">
+                        <img src="../multimedia/iconos/ferias_fiestas.svg" alt="Ferias y fiestas">
+                        <span>Ferias y fiestas</span>
+                    </a>
+                    <a href="../paginas/naturaleza.html">
+                        <img src="../multimedia/iconos/naturaleza.svg" alt="Naturaleza">
+                        <span>Naturaleza</span>
+                    </a>
+                    <a href="../paginas/hospedaje.html">
+                        <img src="../multimedia/iconos/hospedaje.svg" alt="Hospedaje">
+                        <span>Hospedaje</span>
+                    </a>
+                    <a href="../paginas/religion.html">
+                        <img src="../multimedia/iconos/religion.svg" alt="Religión">
+                        <span>Religión</span>
+                    </a>
+                    <a href="../paginas/rutas.html">
+                        <img src="../multimedia/iconos/rutas.svg" alt="Rutas">
+                        <span>Rutas</span>
+                    </a>
+                    <a href="../paginas/sabanagrande_mas.html">
+                        <img src="../multimedia/iconos/sg_icono.svg" alt="Sabana Grande">
+                        <span>Sabana Grande</span>
+                    </a>
+                    <a href="#">
+                        <img src="../multimedia/iconos/ph_icono.svg" alt="Pueblo Hondo">
+                        <span>Pueblo Hondo</span>
+                    </a>
+                    <a href="../paginas/simbolos.html">
+                        <img src="../multimedia/iconos/simbolos.svg" alt="Símbolos">
+                        <span>Símbolos</span>
+                    </a>
+                    <a href="../paginas/recuerdo.html">
+                        <img src="../multimedia/iconos/recuerdo.svg" alt="Deja tu recuerdo">
+                        <span>Deja tu recuerdo</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <main id="main">
+        <section class="carousel-container" aria-label="Carrusel de platillos">
+            <article class="carousel-item side" id="item-prev">
+                <img src="" alt="" id="img-prev" loading="lazy">
+                <h2 class="nombre" id="nom-prev"></h2>
+            </article>
+
+            <article class="carousel-item center" id="item-center" tabindex="0" aria-label="Platillo actual">
+                <img src="" alt="" id="img-center" loading="lazy">
+                <h2 class="nombre" id="nom-center"></h2>
+            </article>
+
+            <article class="carousel-item side" id="item-next">
+                <img src="" alt="" id="img-next" loading="lazy">
+                <h2 class="nombre" id="nom-next"></h2>
+            </article>
+        </section>
+
+        <nav class="carousel-controls" aria-label="Controles del carrusel">
+            <button type="button" id="prev-btn" aria-label="Mostrar platillo anterior" class="nav-btn">
+                <img src="../multimedia/iconos/anterior.svg" alt="Anterior" aria-hidden="true">
+            </button>
+            <button type="button" id="next-btn" aria-label="Mostrar platillo siguiente" class="nav-btn">
+                <img src="../multimedia/iconos/siguiente.svg" alt="Siguiente" aria-hidden="true">
+            </button>
+        </nav>
+
+        <section class="preview-box" aria-live="polite">
+            <button class="close-btn" id="close-btn" aria-label="Cerrar vista previa">✖ Cerrar</button>
+            
+            <div id="default-msg">
+                👆 Haz clic en el platillo central del carrusel para descubrir su receta y detalles.
+            </div>
+
+            <div id="preview-content" hidden>
+                <h3 id="preview-title"></h3>
+                
+                <div id="ingredients-section">
+                    <h4>Ingredientes:</h4>
+                    <ul id="preview-ingredients"></ul>
+                </div>
+
+                <div id="special-content"></div>
+            </div>
+        </section>
+    </main>
+    <script src="../js/app_ppal.js" defer></script>
+    <script src="../js/gastronomia sa.js" defer></script>
+</body>
+</html>

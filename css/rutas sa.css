@@ -1,0 +1,211 @@
+:root {
+    --color-fondo: #f8f9fa;
+    --color-texto: #212529;
+    --color-ruta-normal: #0984E3;
+    --color-ruta-hover: #0984E3;
+    --color-destino: #1d3557;
+    --sombra: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+main .ruta-header {
+    padding: 0 0 1rem;
+    margin-bottom: 1.5rem;
+    color: var(--color-destino);
+}
+
+main .ruta-header h1 {
+    margin: 0 0 0.5rem;
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: var(--color-destino);
+}
+
+main .ruta-header p {
+    margin: 0;
+    font-size: 1rem;
+    color: var(--color-texto);
+}
+
+.rutas-seccion {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto 3rem;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+}
+
+.titulo-mapa {
+    margin-bottom: 0.5rem;
+    color: var(--text-title-color);
+    text-align: center;
+    font-size: clamp(1.7rem, 4vw, 2.4rem);
+    grid-column: 1 / -1;
+}
+
+.instruccion-mapa {
+    margin: 0;
+    color: var(--color-destino);
+    font-size: 1.1rem;
+    text-align: center;
+    grid-column: 1 / -1;
+}
+
+.mapa-contenedor {
+    position: relative;
+    width: 100%;
+    box-shadow: var(--sombra);
+    border-radius: 15px;
+    background-color: white;
+    overflow: hidden;
+}
+
+#mapa-svg {
+    width: 100%;
+    height: auto;
+    display: block;
+    background: transparent;
+}
+
+.mapa-base {
+    opacity: 1;
+    pointer-events: none;
+}
+
+.ruta-interactiva {
+    cursor: pointer;
+    pointer-events: visiblePainted;
+    transition: filter 0.2s ease;
+    fill: none;
+    stroke: var(--color-ruta-normal);
+    stroke-width: 5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    vector-effect: non-scaling-stroke;
+}
+
+.ruta-interactiva:hover,
+.ruta-interactiva:focus,
+.ruta-interactiva.activa {
+    filter: drop-shadow(0 0 3px var(--color-ruta-hover));
+    outline: none;
+    stroke: var(--color-ruta-hover);
+}
+
+[aria-disabled="true"] {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.pestaña-info {
+    --color-acento-ficha: #794455;
+    margin: 0;
+    position: relative;
+    background-color: white;
+    border-left: 5px solid var(--color-acento-ficha);
+    padding: 20px;
+    padding-top: 26px;
+    border-radius: 8px;
+    width: 100%;
+    box-shadow: var(--sombra);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    pointer-events: auto;
+    overflow: hidden;
+}
+
+.pestaña-info::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    height: 8px;
+    background: var(--franja-ficha, #794455);
+}
+
+.ficha-encabezado {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+}
+
+.cerrar-ficha {
+    flex: 0 0 auto;
+    border: 0;
+    border-radius: 50%;
+    width: 2rem;
+    height: 2rem;
+    background: #e9ecef;
+    color: var(--color-texto);
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.cerrar-ficha:hover {
+    background: #d6d9dc;
+}
+
+.titulo-origen {
+    margin: 0 0 0.75rem;
+    color: var(--color-acento-ficha);
+    font-size: 1.5rem;
+}
+
+.mensaje-maps {
+    margin-top: 1rem;
+    line-height: 1.5;
+}
+
+.info-detalles p {
+    margin: 10px 0;
+    line-height: 1.5;
+    font-size: 0.95rem;
+}
+
+.btn-maps {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 15px;
+    background-color: #4285F4;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+    transition: background-color 0.2s ease;
+}
+
+.btn-maps:hover {
+    background-color: #3367d6;
+}
+
+@media (max-width: 768px) {
+    .instruccion-mapa {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 768px) and (pointer: coarse) {
+    #rutas-grupo {
+        touch-action: manipulation;
+    }
+
+    .ruta-interactiva {
+        pointer-events: visibleStroke;
+        stroke-width: 15;
+    }
+
+    .ruta-interactiva:active,
+    .ruta-interactiva.activa {
+        stroke-width: 16;
+    }
+}
+
+@media (min-width: 900px) {
+    .rutas-seccion {
+        grid-template-columns: minmax(0, 1.7fr) minmax(280px, 1fr);
+        align-items: center;
+        column-gap: 2rem;
+        row-gap: 1rem;
+    }
+}

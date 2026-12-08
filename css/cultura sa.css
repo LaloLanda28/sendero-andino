@@ -1,0 +1,201 @@
+.cultura-main {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding-top: 4rem;
+}
+
+.cultura-title {
+    color: var(--background-color);
+    font-size: clamp(1.9rem, 4vw, 2.5rem);
+    line-height: 1.25;
+    margin-top: 0.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.cultura-header {
+    text-align: center;
+    margin-bottom: 1.75rem;
+}
+
+
+
+.cultura-subtitulo {
+    color: var(--text-title-color);
+    max-width: 42rem;
+    margin: 0 auto 1.25rem;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.filtros-cultura {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.filtro-btn {
+    padding: 0.55rem 1.15rem;
+    border-radius: 999px;
+    border: 1.5px solid var(--background-color);
+    background-color: transparent;
+    color: var(--background-color);
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.filtro-btn:hover,
+.filtro-btn.active {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    transform: translateY(-2px);
+}
+
+
+.galeria-cultura {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.35rem;
+}
+
+.cultura-card {
+    position: relative;
+    background-color: var(--background-color);
+    color: #ffffff;
+    border-radius: 1rem;
+    border: 1px solid rgba(246, 236, 222, 0.7);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    box-shadow: 0 0.4rem 1rem rgba(5, 61, 78, 0.12);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, outline 0.2s ease;
+}
+
+.cultura-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.75rem 1.5rem rgba(121, 68, 85, 0.25);
+}
+
+.cultura-card.favorita {
+    outline: 3px solid #000000;
+}
+
+.cultura-card.oculta {
+    display: none;
+}
+
+.cultura-img-wrap {
+    position: relative;
+    height: 210px;
+    padding: 0.45rem;
+    background-color: #fffaf5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cultura-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.badge-categoria {
+    position: absolute;
+    bottom: 0.6rem;
+    left: 0.6rem;
+    background-color: rgba(246, 236, 222, 0.92);
+    color: var(--background-color);
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+}
+
+.fav-btn {
+    position: absolute;
+    top: 0.6rem;
+    right: 0.6rem;
+    width: 2.1rem;
+    height: 2.1rem;
+    border-radius: 50%;
+    border: 1.5px solid rgba(255, 255, 255, 0.8);
+    background-color: rgba(5, 61, 78, 0.65);
+    color: #ffffff;
+    font-size: 1rem;
+    line-height: 1;
+    cursor: pointer;
+    z-index: 5;
+    transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.fav-btn:hover {
+    transform: scale(1.12);
+}
+
+.fav-btn.activo {
+    background-color: #fffaf5;
+    color: #951304;
+    border-color: #951304;
+}
+
+.cultura-body {
+    padding: 1rem 1.1rem 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    flex: 1;
+}
+
+.cultura-body h3 {
+    color: var(--fondo);
+    font-size: 1.1rem;
+}
+
+.cultura-body p {
+    color: var(--text-color);
+    font-size: 0.9rem;
+    line-height: 1.45;
+    text-align: justify;
+}
+
+.aviso-favorito {
+    position: fixed;
+    bottom: 1.25rem;
+    right: 1.25rem;
+    background-color: var(--text-title-color);
+    color: var(--fondo);
+    padding: 0.75rem 1.15rem;
+    border-radius: 0.65rem;
+    box-shadow: 0 0.5rem 1.2rem rgba(0, 0, 0, 0.2);
+    font-size: 0.9rem;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(10px);
+    transition: opacity 0.25s ease, transform 0.25s ease;
+    z-index: 300;
+}
+
+.aviso-favorito.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (max-width: 900px) {
+    .galeria-cultura {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .ficha-destacada {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .galeria-cultura {
+        grid-template-columns: 1fr;
+    }
+}

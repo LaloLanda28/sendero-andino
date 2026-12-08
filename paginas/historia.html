@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historia</title>
+    <link rel="icon" type="image/svg+xml" href="../multimedia/iconos/sendero_andino.svg">
+    <link rel="stylesheet" href="../css/sty_ppal.css">
+    <link rel="stylesheet" href="../css/historia sa.css">
+</head>
+<body>
+    <header>
+        <div class="left">
+            <div class="menu-container">
+                <div class="menu" id="menu">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div>
+            </div>
+            <div class="brand">
+                <img src="../multimedia/imagenes/sendero_andino.jpeg" alt="Logo de Sendero Andino" class="logo">
+                <span class="name">Sendero Andino</span>
+            </div>
+        </div>
+    </header>
+    <div class="sidebar" id="sidebar">
+        <nav>
+            <ul>
+                <li>
+                    <a href="../index.html">
+                        <img src="../multimedia/iconos/inicio.svg" alt="Inicio">
+                        <span>Inicio</span>
+                    </a>
+                    <a href="../paginas/gastronomia.html">
+                        <img src="../multimedia/iconos/gastronomia.svg" alt="Gastronomía">
+                        <span>Gastronomía</span>
+                    </a>
+                    <a href="../paginas/cultura.html">
+                        <img src="../multimedia/iconos/cultura.svg" alt="Cultura">
+                        <span>Cultura</span>
+                    </a>
+                    <a href="../paginas/historia.html" class="selected">
+                        <img src="../multimedia/iconos/V historia.svg" alt="Historia">
+                        <span>Historia</span>
+                    </a>
+                    <a href="../paginas/turismo.html">
+                        <img src="../multimedia/iconos/turismo.svg" alt="Turismo">
+                        <span>Turismo</span>
+                    </a>
+                    <a href="../paginas/ferias_fiestas.html">
+                        <img src="../multimedia/iconos/ferias_fiestas.svg" alt="Ferias y fiestas">
+                        <span>Ferias y fiestas</span>
+                    </a>
+                    <a href="../paginas/naturaleza.html">
+                        <img src="../multimedia/iconos/naturaleza.svg" alt="Naturaleza">
+                        <span>Naturaleza</span>
+                    </a>
+                    <a href="../paginas/hospedaje.html">
+                        <img src="../multimedia/iconos/hospedaje.svg" alt="Hospedaje">
+                        <span>Hospedaje</span>
+                    </a>
+                    <a href="../paginas/religion.html">
+                        <img src="../multimedia/iconos/religion.svg" alt="Religión">
+                        <span>Religión</span>
+                    </a>
+                    <a href="../paginas/rutas.html">
+                        <img src="../multimedia/iconos/rutas.svg" alt="Rutas">
+                        <span>Rutas</span>
+                    </a>
+                    <a href="../paginas/sabanagrande_mas.html">
+                        <img src="../multimedia/iconos/sg_icono.svg" alt="Sabana Grande">
+                        <span>Sabana Grande</span>
+                    </a>
+                    <a href="../paginas/pueblohondo_emg.html">
+                        <img src="../multimedia/iconos/ph_icono.svg" alt="Pueblo Hondo">
+                        <span>Pueblo Hondo</span>
+                    </a>
+                    <a href="../paginas/simbolos.html">
+                        <img src="../multimedia/iconos/simbolos.svg" alt="Símbolos">
+                        <span>Símbolos</span>
+                    </a>
+                    <a href="../paginas/recuerdo.html">
+                        <img src="../multimedia/iconos/recuerdo.svg" alt="Deja tu recuerdo">
+                        <span>Deja tu recuerdo</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <main id="main" class="historia-page">
+        <section class="historia-linea-tiempo" aria-label="Línea de tiempo histórica">
+            <div class="controles-carrusel">
+                <button id="btn-ant" class="btn-nav" type="button" aria-label="Retroceder">
+                    <img src="../multimedia/iconos/anterior.svg" alt="Anterior" aria-hidden="true">
+                </button>
+                <div class="ventana-pergaminos">
+                    <div class="pista-pergaminos" id="pista-pergaminos"></div>
+                </div>
+                <button id="btn-sig" class="btn-nav" type="button" aria-label="Avanzar">
+                    <img src="../multimedia/iconos/siguiente.svg" alt="Siguiente" aria-hidden="true">
+                </button>
+            </div>
+        </section>
+
+        <section class="seccion-detalles" aria-live="polite">
+            <div class="recuadro-detalles" id="recuadro-detalles">
+                <div id="mensaje-invitacion" class="mensaje-invitacion">
+                    <p>📜 Selecciona un pergamino en la línea de tiempo para descubrir los eventos históricos.</p>
+                </div>
+
+                <div id="contenido-eventos" class="contenido-eventos" hidden>
+                    <button id="btn-cerrar" class="btn-cerrar" type="button" aria-label="Cerrar detalles">✖</button>
+                    <h2 id="titulo-periodo">Período</h2>
+                    <div class="layout-eventos">
+                        <div class="lista-eventos">
+                            <h3>Eventos:</h3>
+                            <ul id="lista-dinamica"></ul>
+                        </div>
+                        <div id="galeria-dinamica" class="foto-evento" aria-label="Imágenes del período"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="../js/app_ppal.js" defer></script>
+    <script src="../js/historia sa.js" defer></script>
+</body>
+</html>

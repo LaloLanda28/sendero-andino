@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Religión</title>
+    <link rel="icon" type="image/svg+xml" href="../multimedia/iconos/sendero_andino.svg">
+    <link rel="stylesheet" href="../css/sty_ppal.css">
+    <link rel="stylesheet" href="../css/religion_sa.css">
+</head>
+<body>
+    <header>
+        <div class="left">
+            <div class="menu-container">
+                <div class="menu" id="menu">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div>
+            </div>
+            <div class="brand">
+                <img src="../multimedia/imagenes/sendero_andino.jpeg" alt="Logo de Sendero Andino" class="logo">
+                <span class="name">Sendero Andino</span>
+            </div>
+        </div>
+    </header>
+    <div class="sidebar" id="sidebar">
+        <nav>
+            <ul>
+                <li>
+                    <a href="../index.html">
+                        <img src="../multimedia/iconos/inicio.svg" alt="Inicio">
+                        <span>Inicio</span>
+                    </a>
+                    <a href="../paginas/gastronomia.html">
+                        <img src="../multimedia/iconos/gastronomia.svg" alt="Gastronomía">
+                        <span>Gastronomía</span>
+                    </a>
+                    <a href="../paginas/cultura.html">
+                        <img src="../multimedia/iconos/cultura.svg" alt="Cultura">
+                        <span>Cultura</span>
+                    </a>
+                    <a href="../paginas/historia.html">
+                        <img src="../multimedia/iconos/historia.svg" alt="Historia">
+                        <span>Historia</span>
+                    </a>
+                    <a href="../paginas/turismo.html">
+                        <img src="../multimedia/iconos/turismo.svg" alt="Turismo">
+                        <span>Turismo</span>
+                    </a>
+                    <a href="../paginas/ferias_fiestas.html">
+                        <img src="../multimedia/iconos/ferias_fiestas.svg" alt="Ferias y fiestas">
+                        <span>Ferias y fiestas</span>
+                    </a>
+                    <a href="../paginas/naturaleza.html">
+                        <img src="../multimedia/iconos/naturaleza.svg" alt="Naturaleza">
+                        <span>Naturaleza</span>
+                    </a>
+                    <a href="../paginas/hospedaje.html">
+                        <img src="../multimedia/iconos/hospedaje.svg" alt="Hospedaje">
+                        <span>Hospedaje</span>
+                    </a>
+                    <a href="../paginas/religion.html" class="selected">
+                        <img src="../multimedia/iconos/V religion.svg" alt="Religión">
+                        <span>Religión</span>
+                    </a>
+                    <a href="../paginas/rutas.html">
+                        <img src="../multimedia/iconos/rutas.svg" alt="Rutas">
+                        <span>Rutas</span>
+                    </a>
+                    <a href="../paginas/sabanagrande_mas.html">
+                        <img src="../multimedia/iconos/sg_icono.svg" alt="Sabana Grande">
+                        <span>Sabana Grande</span>
+                    </a>
+                    <a href="../paginas/pueblohondo_emg.html">
+                        <img src="../multimedia/iconos/ph_icono.svg" alt="Pueblo Hondo">
+                        <span>Pueblo Hondo</span>
+                    </a>
+                    <a href="../paginas/simbolos.html">
+                        <img src="../multimedia/iconos/simbolos.svg" alt="Símbolos">
+                        <span>Símbolos</span>
+                    </a>
+                    <a href="../paginas/recuerdo.html">
+                        <img src="../multimedia/iconos/recuerdo.svg" alt="Deja tu recuerdo">
+                        <span>Deja tu recuerdo</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <main id="main" class="religion-page">
+        <section id="catolica" class="seccion-principal">
+            <h2>Iglesia Católica</h2>
+            <p class="subtitulo-patronos">Nuestros patronos</p>
+
+            <div class="grid-santos">
+                <div class="santo-item santo-cristo">
+                    <div class="santo-contenido">
+                        <article class="tarjeta-santo">
+                            <img src="../multimedia/imagenes/santo cristo 2026.png" alt="Santo Cristo de La Grita">
+                            <h3>Santo Cristo de La Grita</h3>
+                        </article>
+                        <div class="historia-santo">
+                            <h3>Historia</h3>
+                            <p>Un día de San Blas de 1610, un terremoto destruyó gran parte de la ciudad. Un grupo se refugió en la aldea Tadea, donde un fraile intentó esculpir una imagen de Cristo crucificado. Al tener problemas con el rostro, escuchó ruidos en su taller y encontró que un ángel había terminado la imagen.</p>
+                        </div>
+                    </div>
+
+                    <div class="audio-row custom-player" data-audio-id="audio-cristo">
+                        <button class="audio-icon-btn play-toggle" type="button" aria-label="Reproducir/Pausar">
+                            <img src="../multimedia/iconos/reproducir.svg" alt="Reproducir" aria-hidden="true">
+                        </button>
+                        <input type="range" class="volume-slider" min="0" max="1" step="0.01" value="0.8" aria-label="Volumen del himno">
+                        <a href="../multimedia/audios/HIMNO AL SANTO CRISTO DE LA GRITA.mp3" class="audio-icon-btn" download aria-label="Descargar himno">
+                            <img src="../multimedia/iconos/descargar.svg" alt="Descargar" aria-hidden="true">
+                        </a>
+                        <button class="audio-icon-btn lyrics-toggle" type="button" data-target="letras-cristo" aria-expanded="false" aria-label="Mostrar letras del himno">
+                            <img src="../multimedia/iconos/letras_himnos.svg" alt="Letras" aria-hidden="true">
+                        </button>
+                        <audio id="audio-cristo" preload="metadata">
+                            <source src="../multimedia/audios/HIMNO AL SANTO CRISTO DE LA GRITA.mp3" type="audio/mpeg">
+                            Tu navegador no soporta el elemento de audio.
+                        </audio>
+                    </div>
+
+                    <div id="letras-cristo" class="letras-box hidden">
+                        <div class="coro">
+                            <strong>Coro</strong>
+                            <p>Santo Cristo del rostro sereno<br>
+                            de La Grita divino pastor<br>
+                            nuestra senda tu luz ilumine<br>
+                            y al andar nos aliente de amor</p>
+                        </div>
+                        <div class="estrofas-grid">
+                            <div class="estrofa">
+                                <strong>I Estrofa</strong>
+                                <p>Peregrinos de todos los siglos<br>
+                                Peregrinos de toda región<br>
+                                Siempre encuentran tus brazos abiertos<br>
+                                Siempre abierto tu buen corazón</p>
+                            </div>
+                            <div class="estrofa">
+                                <strong>II Estrofa</strong>
+                                <p>Por los montes y valles andinos<br>
+                                Mil senderos conducen aquí<br>
+                                Y aunque lejos este nuestro cuerpo<br>
+                                Estará siempre el alma ante ti</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="santo-item virgen-angeles">
+                    <div class="santo-contenido">
+                        <article class="tarjeta-santo">
+                            <img src="../multimedia/imagenes/virgen angeles 2026.png" alt="Virgen de los Ángeles">
+                            <h3>Virgen de los Ángeles</h3>
+                        </article>
+                        <div class="historia-santo">
+                            <h3>Historia</h3>
+                            <p>La advocación se origina en la Porciúncula, un templo concedido a San Francisco de Asís. En 1579, durante los inicios de la colonización, los franciscanos trajeron una imagen y establecieron su culto en el antiguo convento de Santa Clara, que fue demolido y reemplazado por una nueva iglesia dedicada a la Virgen de los Ángeles.</p>
+                        </div>
+                    </div>
+
+                    <div class="audio-row custom-player" data-audio-id="audio-virgen">
+                        <button class="audio-icon-btn play-toggle" type="button" aria-label="Reproducir/Pausar">
+                            <img src="../multimedia/iconos/reproducir.svg" alt="Reproducir" aria-hidden="true">
+                        </button>
+                        <input type="range" class="volume-slider" min="0" max="1" step="0.01" value="0.8" aria-label="Volumen del himno">
+                        <a href="../multimedia/audios/HIMNO A LA VIRGEN DE LOS ANGELES.mp3" class="audio-icon-btn" download aria-label="Descargar himno">
+                            <img src="../multimedia/iconos/descargar.svg" alt="Descargar" aria-hidden="true">
+                        </a>
+                        <button class="audio-icon-btn lyrics-toggle" type="button" data-target="letras-virgen" aria-expanded="false" aria-label="Mostrar letras del himno">
+                            <img src="../multimedia/iconos/letras_himnos.svg" alt="Letras" aria-hidden="true">
+                        </button>
+                        <audio id="audio-virgen" preload="metadata">
+                            <source src="../multimedia/audios/HIMNO A LA VIRGEN DE LOS ANGELES.mp3" type="audio/mpeg">
+                            Tu navegador no soporta el elemento de audio.
+                        </audio>
+                    </div>
+
+                    <div id="letras-virgen" class="letras-box hidden">
+                        <div class="estrofas-grid">
+                            <div class="estrofa">
+                                <strong>I Estrofa</strong>
+                                <p>Entre valles y montañas,<br>
+                                y el verdor de la pradera.<br>
+                                Por un designio del Cielo,<br>
+                                llegaste madre a estas tierras.<br>
+                                Eres desde aquel tiempo<br>
+                                luz que brilla en nuestro pueblo.<br>
+                                Hermosa, dulce y radiante,<br>
+                                María bendita del Cielo.<br>
+                                Y fue así que un día llegaste,<br>
+                                en hombros por los caminos.<br>
+                                Aunque pasaste de largo,<br>
+                                La Grita era tu destino.<br>
+                                Y entre calas y azucenas,<br>
+                                lirios, rosas y claveles,<br>
+                                Eres la flor más hermosa,<br>
+                                Nuestra Señora de los Ángeles.</p>
+                            </div>
+                            <div class="estrofa">
+                                <strong>II Estrofa</strong>
+                                <p>Oh señora, fiel patrona,<br>
+                                bella reina de esta tierra.<br>
+                                Digna portas la corona,<br>
+                                que la fe y amor te dieran.<br>
+                                Majestad y excelsa madre,<br>
+                                a quien tu pueblo venera.<br>
+                                Tú nos guías hasta Cristo,<br>
+                                eres su fulgente estrella.<br>
+                                Tierra grande y prodigiosa,<br>
+                                la nuestra con dos patronos.<br>
+                                La Señora de los Ángeles<br>
+                                y el Santo Cristo milagroso.<br>
+                                Pues quiso Dios protegernos,<br>
+                                dándonos puerta y camino.<br>
+                                Manantial fe y esperanza,<br>
+                                bendición que recibimos.</p>
+                            </div>
+                        </div>
+                        <div class="coro">
+                            <strong>Coro</strong>
+                            <p>Y los ángeles en coro,<br>
+                            Junto a la grey jaureguina.<br>
+                            Te cantamos, Salve oh reina,<br>
+                            Virgen sagrada María. (Bis)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="separador">
+
+        <section id="gnosis" class="seccion-principal">
+            <h2>Gnosis y la Comunidad "El Himalaya"</h2>
+            <div class="grid-gnosis">
+                <article class="info-box">
+                    <h3>¿Qué es la Gnosis?</h3>
+                    <img src="../multimedia/imagenes/el himalaya las porqueras.jpg" alt="Comunidad El Himalaya" class="img-float-left">
+                    <p>En un sentido general, se refiere al conocimiento absoluto de lo divino y la esencia interior, más allá de la razón. El municipio Jáuregui es un sitio importante para el movimiento gnóstico moderno en Venezuela y otros países.</p>
+                </article>
+                <article class="info-box">
+                    <h3>Comunidad El Himalaya</h3>
+                    <p>La hermandad Gnóstica inició en 1970 una comuna en Las Mesadas de Las Porqueras, rindiendo tributo al espíritu. Desde 1982, se desarrolló la Educación Inicial en una casa. En 1994, comenzaron clases para 11 niños en la cocina del Monasterio. En 1997, la comunidad unió esfuerzos para comprar un terreno y, dos años después, construyeron su propia escuela, inaugurando la primera aula el 30 de octubre de 1999.</p>
+                </article>
+                <article class="info-box">
+                    <h3>Monasterio Lumen de Lumine</h3>
+                    <img src="../multimedia/imagenes/monasterio el himalaya.png" alt="Foto del Monasterio" class="img-float-right">
+                    <p>El monasterio, inicialmente planeado cerca de Tovar, se construyó en Las Porqueras debido a la alta elevación del terreno de este sector. Se logró gracias a la ayuda de un miembro de la comunidad con un familiar que poseía un terreno en la zona. Fue consagrado el 3 de mayo de 1981, y todos los 27 de cada mes, diversas personas se reúnen allí a celebrar la misa gnóstica.</p>
+                </article>
+            </div>
+        </section>
+
+        <hr class="separador">
+
+        <section id="otras-religiones" class="seccion-principal">
+            <h2>Otras Manifestaciones Religiosas</h2>
+            <div class="grid-otras">
+                <article class="tarjeta-religion">
+                    <h3>Adventista</h3>
+                    <p>Una de las iglesias adventistas del séptimo día está ubicada en el sector 11 de Junio, metros abajo del centro de La Grita. Otra iglesia se encuentra en la aldea Venegara, parroquia Miguel Antonio Salas.</p>
+                    <img src="../multimedia/imagenes/adventistas.png" alt="Iglesia Adventista">
+                </article>
+                <article class="tarjeta-religion">
+                    <h3>Pentecostal</h3>
+                    <p>Una de las iglesias pentecostales en la localidad está ubicada en el sector El Surural, metros abajo de la cancha de la comunidad.</p>
+                    <img src="../multimedia/imagenes/iglesia pentecostal.jpg" alt="Iglesia Pentecostal">
+                </article>
+                <article class="tarjeta-religion">
+                    <h3>Mormón</h3>
+                    <p>Esta iglesia tiene una presencia activa en la comunidad. Está ubicada en la vía principal a El Surural, frente al instituto de educación especial.</p>
+                    <img src="../multimedia/imagenes/WhatsApp Image 2026-09-22 at 2.22.44 PM.jpeg" alt="Mormones">
+                </article>
+            </div>
+        </section>
+    </main>
+    <script src="../js/app_ppal.js" defer></script>
+    <script src="../js/religion_sa.js" defer></script>
+</body>
+</html>

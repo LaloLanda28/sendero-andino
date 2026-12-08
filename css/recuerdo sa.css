@@ -1,0 +1,183 @@
+.recuerdo-page {
+    width: min(100%, 52rem);
+    margin: 0 auto;
+    display: grid;
+    gap: 1.75rem;
+}
+
+.recuerdo-header {
+    display: grid;
+    gap: 0.5rem;
+    text-align: center;
+    padding: 0.5rem 0 0;
+}
+
+.eyebrow {
+    color: #794455;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.18rem;
+    text-transform: uppercase;
+}
+
+.recuerdo-header h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: #794455;
+    line-height: 1.1;
+}
+
+.subtitulo {
+    color: #5c5b57;
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+.recuerdo-form {
+    display: grid;
+    gap: 0.9rem;
+    background: #fff;
+    border: 2px solid #d7d9be;
+    border-radius: 1.25rem;
+    padding: 1.5rem;
+    box-shadow: 0 0.65rem 1.5rem rgba(25, 47, 79, 0.08);
+}
+
+.recuerdo-form label {
+    font-weight: 700;
+    color: #053d4e;
+}
+
+.recuerdo-form input,
+.recuerdo-form textarea {
+    width: 100%;
+    padding: 0.9rem 1rem;
+    border: 1.5px solid #d7d9be;
+    border-radius: 0.9rem;
+    background: #fdfdfb;
+    color: #1f2d3d;
+    font: inherit;
+    resize: vertical;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.recuerdo-form input:focus,
+.recuerdo-form textarea:focus {
+    outline: none;
+    border-color: #794455;
+    box-shadow: 0 0 0 0.16rem rgba(121, 68, 85, 0.15);
+}
+
+.recuerdo-form button,
+.btn-delete {
+    border: none;
+    border-radius: 999px;
+    background: #794455;
+    color: #fff;
+    font: inherit;
+    font-weight: 700;
+    padding: 0.8rem 1.2rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.recuerdo-form button {
+    justify-self: start;
+    margin-top: 0.4rem;
+}
+
+.recuerdo-form button:hover,
+.btn-delete:hover {
+    background: #623247;
+    transform: translateY(-1px);
+}
+
+.recuerdo-lista-wrap {
+    background: #fff;
+    border: 2px solid #d7d9be;
+    border-radius: 1.25rem;
+    padding: 1.5rem;
+    display: grid;
+    gap: 1rem;
+}
+
+.recuerdo-lista-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.recuerdo-lista-header h2 {
+    color: #053d4e;
+    font-size: 1.5rem;
+}
+
+#contadorMemorias {
+    color: #794455;
+    font-weight: 700;
+}
+
+.recuerdo-lista {
+    display: grid;
+    gap: 1rem;
+}
+
+.memoria-item {
+    background: #f6ecde;
+    border-left: 0.35rem solid #794455;
+    border-radius: 1rem;
+    padding: 1rem 1.1rem;
+    display: grid;
+    gap: 0.75rem;
+}
+
+.memoria-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.memoria-meta strong {
+    color: #053d4e;
+    font-size: 1.05rem;
+}
+
+.memoria-fecha {
+    color: #794455;
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
+.memoria-texto {
+    white-space: pre-wrap;
+    line-height: 1.7;
+    color: #2a2f36;
+}
+
+.mensaje-vacio {
+    text-align: center;
+    padding: 1rem;
+    color: #794455;
+    font-style: italic;
+    background: rgba(121, 68, 85, 0.05);
+    border-radius: 0.75rem;
+}
+
+@media (max-width: 640px) {
+    main {
+        padding: 1.25rem 1rem 2rem;
+    }
+
+    .recuerdo-form,
+    .recuerdo-lista-wrap {
+        padding: 1rem;
+    }
+
+    .recuerdo-lista-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
