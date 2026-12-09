@@ -209,7 +209,7 @@ const hospedajes = [
         },
         {
             nombre: 'Posada Mía',
-            foto: '../multimedia/imagenes/posada mia.png',
+            foto: '../multimedia/imagenes/Posada mia LG.png',
             x: 37, y: 70,
             linkDireccion: 'https://maps.app.goo.gl/n1MntRo2sTMn5VCh8',
             whatsapp: ['04147063806'],
